@@ -572,7 +572,7 @@ for details.
 
 Yes. Check the @file{doc/examples} directory in the source
 repository, also available online at:
-@url{https://github.com/FFmpeg/FFmpeg/tree/master/doc/examples}.
+@url{https://github.com/niumeng07/FFmpeg/tree/master/doc/examples}.
 
 Examples are also installed by default, usually in
 @code{$PREFIX/share/ffmpeg/examples}.
